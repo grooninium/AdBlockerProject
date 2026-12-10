@@ -1,0 +1,328 @@
+2026-12-09 01:39:23,795 - INFO - ====== WebDriver manager ======
+2026-12-09 01:39:25,295 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-09 01:39:25,606 - INFO - There is no [win64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-09 01:39:26,265 - INFO - There is no [win64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-09 01:39:26,265 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-09 01:39:26,995 - INFO - WebDriver version 158.0.8127.107 selected
+2026-12-09 01:39:27,000 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chromedriver-win64.zip
+2026-12-09 01:39:27,001 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chromedriver-win64.zip
+2026-12-09 01:39:27,302 - INFO - Driver downloading response is 200
+2026-12-09 01:39:28,297 - INFO - Driver has been saved in cache [C:\Users\ertha\.wdm\drivers\chromedriver\win64\158.0.8127.107]
+2026-12-09 01:39:31,857 - INFO - Navigating to: https://example.com
+2026-12-09 01:39:31,859 - INFO - Blocked ad domain: *googlesyndication.com
+2026-12-09 01:39:31,862 - INFO - Blocked ad domain: *doubleclick.net
+2026-12-09 01:39:31,864 - INFO - Blocked ad domain: *adnxs.com
+2026-12-10 01:39:03,512 - INFO - ====== WebDriver manager ======
+2026-12-10 01:39:05,115 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-10 01:39:05,464 - INFO - There is no [win64] chromedriver "159.0.8154.59" for browser google-chrome "159.0.8154" in cache
+2026-12-10 01:39:06,195 - INFO - There is no [win64] chromedriver "159.0.8154.59" for browser google-chrome "159.0.8154" in cache
+2026-12-10 01:39:06,195 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-10 01:39:06,808 - INFO - WebDriver version 159.0.8154.59 selected
+2026-12-10 01:39:06,813 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+2026-12-10 01:39:06,813 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+2026-12-10 01:39:07,091 - INFO - Driver downloading response is 200
+2026-12-10 01:39:08,444 - INFO - Driver has been saved in cache [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59]
+2026-12-10 01:39:12,766 - INFO - Navigating to: https://example.com
+2026-12-10 01:39:16,870 - ERROR - Error browsing website: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e91372]
+	(No symbol) [0x7ff625ed0de6]
+	(No symbol) [0x7ff625ed58af]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 01:39:18,958 - INFO - Browser session ended
+2026-12-10 01:41:33,197 - INFO - ====== WebDriver manager ======
+2026-12-10 01:41:34,020 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 01:41:34,491 - INFO - Navigating to: https://example.com
+2026-12-10 01:51:35,079 - INFO - ====== WebDriver manager ======
+2026-12-10 01:51:35,833 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 01:51:36,317 - INFO - Navigating to: https://example.com
+2026-12-10 01:54:42,984 - INFO - ====== WebDriver manager ======
+2026-12-10 01:54:43,730 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 01:54:44,247 - INFO - Navigating to: https://example.com
+2026-12-10 01:54:45,326 - ERROR - Error browsing website: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff626412acd]
+	(No symbol) [0x7ff625eba66d]
+	(No symbol) [0x7ff625eccc82]
+	(No symbol) [0x7ff625ecabad]
+	(No symbol) [0x7ff625eca6fc]
+	(No symbol) [0x7ff625e8e38b]
+	(No symbol) [0x7ff625e8e572]
+	(No symbol) [0x7ff625e8e7b5]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6266a56f1]
+	(No symbol) [0x7ff625e8d3e4]
+	(No symbol) [0x7ff626651c4f]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 01:54:47,476 - INFO - Browser session ended
+2026-12-10 02:05:59,865 - ERROR - Error browsing website: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.58); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e96f0f]
+	(No symbol) [0x7ff625ea7717]
+	(No symbol) [0x7ff625ed0e36]
+	(No symbol) [0x7ff625ed58af]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:06:02,112 - INFO - Browser session ended
+2026-12-10 02:06:04,876 - INFO - ====== WebDriver manager ======
+2026-12-10 02:06:05,644 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:06:06,116 - INFO - Navigating to: https://example.com
+2026-12-10 02:10:44,233 - ERROR - Error browsing website: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff626412acd]
+	(No symbol) [0x7ff625eba66d]
+	(No symbol) [0x7ff625eccc82]
+	(No symbol) [0x7ff625ecabad]
+	(No symbol) [0x7ff625eca6fc]
+	(No symbol) [0x7ff625e8e38b]
+	(No symbol) [0x7ff625e8e572]
+	(No symbol) [0x7ff625e8e7b5]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6266a56f1]
+	(No symbol) [0x7ff625e8d3e4]
+	(No symbol) [0x7ff626651c4f]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:10:46,314 - INFO - Browser session ended
+2026-12-10 02:12:13,567 - INFO - ====== WebDriver manager ======
+2026-12-10 02:12:13,568 - INFO - Browser session ended
+2026-12-10 02:12:40,421 - INFO - ====== WebDriver manager ======
+2026-12-10 02:12:41,421 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:12:41,930 - INFO - Navigating to: https://example.com
+2026-12-10 02:15:28,383 - ERROR - Error browsing website: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff626412acd]
+	(No symbol) [0x7ff625eba66d]
+	(No symbol) [0x7ff625eccc82]
+	(No symbol) [0x7ff625ecabad]
+	(No symbol) [0x7ff625eca6fc]
+	(No symbol) [0x7ff625e8e38b]
+	(No symbol) [0x7ff625e8e572]
+	(No symbol) [0x7ff625e8e7b5]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6266a56f1]
+	(No symbol) [0x7ff625e8d3e4]
+	(No symbol) [0x7ff626651c4f]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:15:30,478 - INFO - Browser session ended
+2026-12-10 02:15:39,755 - INFO - ====== WebDriver manager ======
+2026-12-10 02:15:39,756 - INFO - Browser session ended
+2026-12-10 02:16:19,998 - INFO - ====== WebDriver manager ======
+2026-12-10 02:16:20,810 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:16:21,330 - INFO - Navigating to: https://example.com
+2026-12-10 02:19:55,286 - INFO - ====== WebDriver manager ======
+2026-12-10 02:19:55,286 - INFO - Browser session ended
+2026-12-10 02:20:41,183 - ERROR - Error browsing website: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff626412acd]
+	(No symbol) [0x7ff625eba66d]
+	(No symbol) [0x7ff625eccc82]
+	(No symbol) [0x7ff625ecabad]
+	(No symbol) [0x7ff625eca6fc]
+	(No symbol) [0x7ff625e8e38b]
+	(No symbol) [0x7ff625e8e572]
+	(No symbol) [0x7ff625e8e7b5]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6266a56f1]
+	(No symbol) [0x7ff625e8d3e4]
+	(No symbol) [0x7ff626651c4f]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:20:43,264 - INFO - Browser session ended
+2026-12-10 02:20:46,097 - INFO - ====== WebDriver manager ======
+2026-12-10 02:20:46,860 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:20:47,326 - INFO - Navigating to: https://example.com
+2026-12-10 02:20:52,516 - INFO - Closed pop-under browser window
+2026-12-10 02:21:28,178 - INFO - Closed pop-under browser window
+2026-12-10 02:21:38,429 - INFO - Closed pop-under browser window
+2026-12-10 02:21:43,545 - ERROR - Error browsing website: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.58); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e95756]
+	(No symbol) [0x7ff625e9662f]
+	(No symbol) [0x7ff625ea18fc]
+	(No symbol) [0x7ff625e90d74]
+	(No symbol) [0x7ff625ed26ed]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:21:45,948 - INFO - Browser session ended
+2026-12-10 02:24:55,653 - INFO - ====== WebDriver manager ======
+2026-12-10 02:25:30,746 - INFO - ====== WebDriver manager ======
+2026-12-10 02:25:30,747 - INFO - Browser session ended
+2026-12-10 02:26:08,280 - INFO - ====== WebDriver manager ======
+2026-12-10 02:26:09,025 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:26:09,527 - INFO - Navigating to: https://example.com
+2026-12-10 02:26:35,083 - ERROR - Error browsing website: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.58); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e95756]
+	(No symbol) [0x7ff625e9662f]
+	(No symbol) [0x7ff625ea18fc]
+	(No symbol) [0x7ff625e90d74]
+	(No symbol) [0x7ff625ed26ed]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:26:37,254 - INFO - Browser session ended
+2026-12-10 02:28:00,347 - INFO - ====== WebDriver manager ======
+2026-12-10 02:28:00,348 - INFO - Browser session ended
+2026-12-10 02:28:44,554 - INFO - ====== WebDriver manager ======
+2026-12-10 02:28:45,370 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:28:45,999 - INFO - Navigating to: https://example.com
+2026-12-10 02:29:32,145 - WARNING - Original browser window is no longer available
+2026-12-10 02:29:32,149 - ERROR - Error browsing website: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e91372]
+	(No symbol) [0x7ff625ed0de6]
+	(No symbol) [0x7ff625ed58af]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:29:34,595 - INFO - Browser session ended
+2026-12-10 02:29:40,367 - INFO - ====== WebDriver manager ======
+2026-12-10 02:29:41,125 - INFO - Driver [C:\Users\ertha\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-10 02:29:41,633 - INFO - Navigating to: https://example.com
+2026-12-10 02:29:51,858 - INFO - Closed pop-under browser window
+2026-12-10 02:30:22,559 - ERROR - Error browsing website: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.58); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6261108f5]
+	(No symbol) [0x7ff62600d510]
+	(No symbol) [0x7ff625ea15bd]
+	(No symbol) [0x7ff625e95756]
+	(No symbol) [0x7ff625e9662f]
+	(No symbol) [0x7ff625ea18fc]
+	(No symbol) [0x7ff625e90d74]
+	(No symbol) [0x7ff625ed26ed]
+	(No symbol) [0x7ff625eba87b]
+	(No symbol) [0x7ff625ebbbc3]
+	(No symbol) [0x7ff6265e695f]
+	(No symbol) [0x7ff6266064f8]
+	(No symbol) [0x7ff6265fa930]
+	(No symbol) [0x7ff62623a1ee]
+	(No symbol) [0x7ff62601da93]
+	(No symbol) [0x7ff6260180c4]
+	(No symbol) [0x7ff62601824e]
+	(No symbol) [0x7ff62600008c]
+	(No symbol) [0x7ffd4b33dda7]
+	(No symbol) [0x7ffd4cb19c6c]
+
+2026-12-10 02:30:24,726 - INFO - Browser session ended
