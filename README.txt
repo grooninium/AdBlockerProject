@@ -1,0 +1,1 @@
+To use this program, run the frontend.py program on any python compiler to be able to use the frontend of the program necessary to run the program through another device. To just use the ad blocker, run only the base.py on any python compiler.
